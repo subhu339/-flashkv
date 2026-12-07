@@ -1,0 +1,37 @@
+Start testing: Dec 06 18:16 IST
+----------------------------------------------------------
+1/1 Testing: FlashKVTests
+1/1 Test: FlashKVTests
+Command: "/mnt/c/Users/gk173/-flashkv/flashkv/build_ci/test_engine"
+Directory: /mnt/c/Users/gk173/-flashkv/flashkv/build_ci
+"FlashKVTests" start time: Dec 06 18:16 IST
+Output:
+----------------------------------------------------------
+[ RUN ] 1. Put/Get/Delete basics
+[ PASS ] 1. Put/Get/Delete basics
+[ RUN ] 2. Missing key -> nullopt
+[ PASS ] 2. Missing key -> nullopt
+[ RUN ] 3. Crash recovery (WAL)
+[ PASS ] 3. Crash recovery (WAL)
+[ RUN ] 4. Torn WAL record
+[ PASS ] 4. Torn WAL record
+[ RUN ] 5. Flush then reopen
+[ PASS ] 5. Flush then reopen
+[ RUN ] 6. Delete after flush
+[ PASS ] 6. Delete after flush
+[ RUN ] 7. Newer value wins
+[ PASS ] 7. Newer value wins
+[ RUN ] 8. Concurrency
+[ PASS ] 8. Concurrency
+
+========================================
+Results: 8 passed, 0 failed.
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"FlashKVTests" end time: Dec 06 18:16 IST
+"FlashKVTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 06 18:16 IST

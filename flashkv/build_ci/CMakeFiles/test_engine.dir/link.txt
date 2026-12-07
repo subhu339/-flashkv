@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/test_engine.dir/tests/test_engine.cpp.o -o test_engine  libflashkv.a 

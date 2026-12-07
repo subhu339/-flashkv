@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/benchmark.dir/tests/benchmark.cpp.o -o benchmark  libflashkv.a 

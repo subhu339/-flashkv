@@ -1,0 +1,6 @@
+/mnt/c/Users/gk173/-flashkv/flashkv/build_ci/CMakeFiles/flashkv.dir
+/mnt/c/Users/gk173/-flashkv/flashkv/build_ci/CMakeFiles/test_engine.dir
+/mnt/c/Users/gk173/-flashkv/flashkv/build_ci/CMakeFiles/benchmark.dir
+/mnt/c/Users/gk173/-flashkv/flashkv/build_ci/CMakeFiles/test.dir
+/mnt/c/Users/gk173/-flashkv/flashkv/build_ci/CMakeFiles/edit_cache.dir
+/mnt/c/Users/gk173/-flashkv/flashkv/build_ci/CMakeFiles/rebuild_cache.dir

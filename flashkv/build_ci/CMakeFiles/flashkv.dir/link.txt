@@ -1,0 +1,2 @@
+/usr/bin/ar qc libflashkv.a CMakeFiles/flashkv.dir/src/bloom_filter.cpp.o CMakeFiles/flashkv.dir/src/memtable.cpp.o CMakeFiles/flashkv.dir/src/wal.cpp.o CMakeFiles/flashkv.dir/src/sstable.cpp.o CMakeFiles/flashkv.dir/src/engine.cpp.o
+/usr/bin/ranlib libflashkv.a
